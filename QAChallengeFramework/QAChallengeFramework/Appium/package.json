@@ -1,0 +1,25 @@
+{
+  "name": "qa-challenge-appium",
+  "version": "1.0.0",
+  "description": "Appium/WebdriverIO automation for QAChallengeApp (iOS)",
+  "scripts": {
+  "test": "wdio run config/wdio.conf.js",
+  "test:login": "wdio run config/wdio.conf.js --spec tests/login.test.js",
+  "test:inventory": "wdio run config/wdio.conf.js --spec tests/inventory.test.js",
+  "test:cart": "wdio run config/wdio.conf.js --spec tests/cart.test.js",
+  "test:checkout": "wdio run config/wdio.conf.js --spec tests/checkout.test.js",
+  "run:ios": "powershell -ExecutionPolicy Bypass -File scripts\\run-ios-tests.ps1",
+  "run:ios:appium": "powershell -ExecutionPolicy Bypass -File scripts\\run-ios-tests.ps1 -StartAppium"
+  ,"run:ios:browserstack": "wdio run config/wdio.conf.browserstack.js"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@wdio/appium-service": "^8.0.0",
+    "@wdio/cli": "^8.0.0",
+    "@wdio/local-runner": "^8.0.0",
+    "@wdio/mocha-framework": "^8.0.0",
+    "@wdio/spec-reporter": "^8.0.0",
+    "appium": "^2.0.0",
+    "appium-xcuitest-driver": "^5.0.0"
+  }
+}
